@@ -1,0 +1,5 @@
+employeeId,firstName,lastName,email,address,phoneNumber,clockedIn,hiredDate,tier,certification
+1,John,Smith,john@email.com,123MainSt,5551112222,true,01/01/2020,tier1,none
+2,Sarah,Johnson,sarah@email.com,456OakSt,5553334444,true,02/15/2021,tier2,network
+3,Mike,Brown,mike@email.com,789PineSt,5555556666,false,03/20/2022,tier1,none
+4,Emily,Davis,emily@email.com,321ElmSt,5557778888,true,04/10/2023,tier2,security

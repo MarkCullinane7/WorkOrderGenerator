@@ -1,0 +1,165 @@
+log: 04/07/2026 18:05:27 : Loading Employee Data
+log: 04/07/2026 18:05:27 : Loading Ticket Data
+log: 04/07/2026 18:05:27 : Loading Ticket Data
+log: 04/07/2026 18:05:27 : Writing Work Order Data to File
+log: 04/07/2026 18:05:27 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:11:51 : Loading Employee Data
+log: 04/07/2026 18:11:51 : Loading Ticket Data
+log: 04/07/2026 18:11:51 : Loading Ticket Data
+log: 04/07/2026 18:11:51 : Writing Work Order Data to File
+log: 04/07/2026 18:11:51 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:12:16 : Loading Employee Data
+log: 04/07/2026 18:12:16 : Loading Ticket Data
+log: 04/07/2026 18:12:16 : Loading Ticket Data
+log: 04/07/2026 18:12:28 : Loading Employee Data
+log: 04/07/2026 18:12:28 : Loading Ticket Data
+log: 04/07/2026 18:12:28 : Loading Ticket Data
+log: 04/07/2026 18:12:28 : Writing Work Order Data to File
+log: 04/07/2026 18:12:28 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:12:51 : Loading Employee Data
+log: 04/07/2026 18:12:51 : Loading Ticket Data
+log: 04/07/2026 18:12:51 : Loading Ticket Data
+log: 04/07/2026 18:12:51 : Writing Work Order Data to File
+log: 04/07/2026 18:12:51 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:13:25 : Loading Employee Data
+log: 04/07/2026 18:13:25 : Loading Ticket Data
+log: 04/07/2026 18:13:25 : Loading Ticket Data
+log: 04/07/2026 18:13:25 : Writing Work Order Data to File
+log: 04/07/2026 18:13:25 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:13:48 : Loading Employee Data
+log: 04/07/2026 18:13:48 : Loading Ticket Data
+log: 04/07/2026 18:13:48 : Loading Ticket Data
+log: 04/07/2026 18:13:48 : Writing Work Order Data to File
+log: 04/07/2026 18:13:48 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:15:45 : Loading Employee Data
+log: 04/07/2026 18:15:45 : Loading Ticket Data
+log: 04/07/2026 18:15:45 : Loading Ticket Data
+log: 04/07/2026 18:22:12 : Loading Employee Data
+log: 04/07/2026 18:22:12 : Loading Ticket Data
+log: 04/07/2026 18:22:12 : Loading Ticket Data
+log: 04/07/2026 18:26:51 : Loading Employee Data
+log: 04/07/2026 18:26:51 : Loading Ticket Data
+log: 04/07/2026 18:26:51 : Loading Ticket Data
+log: 04/07/2026 18:26:51 : Writing Work Order Data to File
+log: 04/07/2026 18:26:51 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:30:59 : Loading Employee Data
+log: 04/07/2026 18:30:59 : Loading Ticket Data
+log: 04/07/2026 18:30:59 : Loading Ticket Data
+log: 04/07/2026 18:31:00 : Writing Work Order Data to File
+log: 04/07/2026 18:31:00 : 200,David,Black,6001,01/04/2026,04/07/2026 18:31:00,2,Sarah,Johnson,true,network
+log: 04/07/2026 18:31:00 : 201,Eva,Stone,6002,01/05/2026,04/07/2026 18:31:00,4,Emily,Davis,true,security
+log: 04/07/2026 18:31:00 : 202,Frank,Moore,6003,01/06/2026,04/07/2026 18:31:00,2,Sarah,Johnson,true,network
+log: 04/07/2026 18:31:00 : 100,Alan,Walker,5001,01/01/2026,04/07/2026 18:31:00,1,John,Smith,true
+log: 04/07/2026 18:31:00 : 101,Beth,White,5002,01/02/2026,04/07/2026 18:31:00,3,Mike,Brown,false
+log: 04/07/2026 18:31:00 : 102,Chris,Green,5003,01/03/2026,04/07/2026 18:31:00,1,John,Smith,true
+log: 04/07/2026 18:31:00 : Work Order File Created. Program Exiting
+log: 04/07/2026 18:31:10 : Loading Employee Data
+log: 04/07/2026 18:31:10 : Loading Ticket Data
+log: 04/07/2026 18:31:10 : Loading Ticket Data
+log: 04/07/2026 18:31:10 : Writing Work Order Data to File
+log: 04/07/2026 18:31:10 : 200,David,Black,6001,01/04/2026,04/07/2026 18:31:10,2,Sarah,Johnson,true,network
+log: 04/07/2026 18:31:10 : 201,Eva,Stone,6002,01/05/2026,04/07/2026 18:31:10,4,Emily,Davis,true,security
+log: 04/07/2026 18:31:10 : 202,Frank,Moore,6003,01/06/2026,04/07/2026 18:31:10,2,Sarah,Johnson,true,network
+log: 04/07/2026 18:31:10 : 100,Alan,Walker,5001,01/01/2026,04/07/2026 18:31:10,1,John,Smith,true
+log: 04/07/2026 18:31:10 : 101,Beth,White,5002,01/02/2026,04/07/2026 18:31:10,3,Mike,Brown,false
+log: 04/07/2026 18:31:10 : 102,Chris,Green,5003,01/03/2026,04/07/2026 18:31:10,1,John,Smith,true
+log: 04/07/2026 18:31:10 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:48:58 : Loading Employee Data
+log: 04/17/2026 20:48:58 : Loading Ticket Data
+log: 04/17/2026 20:48:58 : Loading Ticket Data
+log: 04/17/2026 20:48:58 : Writing Work Order Data to File
+log: 04/17/2026 20:48:58 : 200,David,Black,6001,01/04/2026,04/17/2026 20:48:58,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:48:58 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:48:58,4,Emily,Davis,true,security
+log: 04/17/2026 20:48:58 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:48:58,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:48:58 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:48:58,1,John,Smith,true
+log: 04/17/2026 20:48:58 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:48:58,3,Mike,Brown,false
+log: 04/17/2026 20:48:58 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:48:58,1,John,Smith,true
+log: 04/17/2026 20:48:58 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:49:13 : Loading Employee Data
+log: 04/17/2026 20:49:13 : Loading Ticket Data
+log: 04/17/2026 20:49:13 : Loading Ticket Data
+log: 04/17/2026 20:49:13 : Writing Work Order Data to File
+log: 04/17/2026 20:49:13 : 200,David,Black,6001,01/04/2026,04/17/2026 20:49:13,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:13 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:49:13,4,Emily,Davis,true,security
+log: 04/17/2026 20:49:13 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:49:13,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:13 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:49:13,1,John,Smith,true
+log: 04/17/2026 20:49:13 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:49:13,3,Mike,Brown,false
+log: 04/17/2026 20:49:13 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:49:13,1,John,Smith,true
+log: 04/17/2026 20:49:13 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:49:31 : Loading Employee Data
+log: 04/17/2026 20:49:31 : Loading Ticket Data
+log: 04/17/2026 20:49:31 : Loading Ticket Data
+log: 04/17/2026 20:49:31 : Writing Work Order Data to File
+log: 04/17/2026 20:49:31 : 200,David,Black,6001,01/04/2026,04/17/2026 20:49:31,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:31 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:49:31,4,Emily,Davis,true,security
+log: 04/17/2026 20:49:31 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:49:31,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:31 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:49:31,1,John,Smith,true
+log: 04/17/2026 20:49:31 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:49:31,3,Mike,Brown,false
+log: 04/17/2026 20:49:31 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:49:31,1,John,Smith,true
+log: 04/17/2026 20:49:31 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:49:39 : Loading Employee Data
+log: 04/17/2026 20:49:39 : Loading Ticket Data
+log: 04/17/2026 20:49:39 : Loading Ticket Data
+log: 04/17/2026 20:49:39 : Writing Work Order Data to File
+log: 04/17/2026 20:49:39 : 200,David,Black,6001,01/04/2026,04/17/2026 20:49:39,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:39 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:49:39,4,Emily,Davis,true,security
+log: 04/17/2026 20:49:39 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:49:39,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:39 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:49:39,1,John,Smith,true
+log: 04/17/2026 20:49:39 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:49:39,3,Mike,Brown,false
+log: 04/17/2026 20:49:39 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:49:39,1,John,Smith,true
+log: 04/17/2026 20:49:39 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:49:49 : Loading Employee Data
+log: 04/17/2026 20:49:49 : Loading Ticket Data
+log: 04/17/2026 20:49:49 : Loading Ticket Data
+log: 04/17/2026 20:49:49 : Writing Work Order Data to File
+log: 04/17/2026 20:49:49 : 200,David,Black,6001,01/04/2026,04/17/2026 20:49:49,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:49 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:49:49,4,Emily,Davis,true,security
+log: 04/17/2026 20:49:49 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:49:49,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:49:49 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:49:49,1,John,Smith,true
+log: 04/17/2026 20:49:49 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:49:49,3,Mike,Brown,false
+log: 04/17/2026 20:49:49 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:49:49,1,John,Smith,true
+log: 04/17/2026 20:49:49 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:50:02 : Loading Employee Data
+log: 04/17/2026 20:50:02 : Loading Ticket Data
+log: 04/17/2026 20:50:02 : Loading Ticket Data
+log: 04/17/2026 20:50:02 : Writing Work Order Data to File
+log: 04/17/2026 20:50:02 : 200,David,Black,6001,01/04/2026,04/17/2026 20:50:02,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:50:02 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:50:02,4,Emily,Davis,true,security
+log: 04/17/2026 20:50:02 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:50:02,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:50:02 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:50:02,1,John,Smith,true
+log: 04/17/2026 20:50:02 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:50:02,3,Mike,Brown,false
+log: 04/17/2026 20:50:02 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:50:02,1,John,Smith,true
+log: 04/17/2026 20:50:02 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:51:10 : Loading Employee Data
+log: 04/17/2026 20:51:10 : Loading Ticket Data
+log: 04/17/2026 20:51:10 : Loading Ticket Data
+log: 04/17/2026 20:51:10 : Writing Work Order Data to File
+log: 04/17/2026 20:51:10 : 200,David,Black,6001,01/04/2026,04/17/2026 20:51:10,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:10 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:51:10,4,Emily,Davis,true,security
+log: 04/17/2026 20:51:10 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:51:10,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:10 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:51:10,1,John,Smith,true
+log: 04/17/2026 20:51:10 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:51:10,3,Mike,Brown,false
+log: 04/17/2026 20:51:10 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:51:10,1,John,Smith,true
+log: 04/17/2026 20:51:10 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:51:30 : Loading Employee Data
+log: 04/17/2026 20:51:30 : Loading Ticket Data
+log: 04/17/2026 20:51:30 : Loading Ticket Data
+log: 04/17/2026 20:51:30 : Writing Work Order Data to File
+log: 04/17/2026 20:51:30 : 200,David,Black,6001,01/04/2026,04/17/2026 20:51:30,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:30 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:51:30,4,Emily,Davis,true,security
+log: 04/17/2026 20:51:30 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:51:30,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:30 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:51:30,1,John,Smith,true
+log: 04/17/2026 20:51:30 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:51:30,3,Mike,Brown,false
+log: 04/17/2026 20:51:30 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:51:30,1,John,Smith,true
+log: 04/17/2026 20:51:30 : Work Order File Created. Program Exiting
+log: 04/17/2026 20:51:56 : Loading Employee Data
+log: 04/17/2026 20:51:56 : Loading Ticket Data
+log: 04/17/2026 20:51:56 : Loading Ticket Data
+log: 04/17/2026 20:51:56 : Writing Work Order Data to File
+log: 04/17/2026 20:51:56 : 200,David,Black,6001,01/04/2026,04/17/2026 20:51:56,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:56 : 201,Eva,Stone,6002,01/05/2026,04/17/2026 20:51:56,4,Emily,Davis,true,security
+log: 04/17/2026 20:51:56 : 202,Frank,Moore,6003,01/06/2026,04/17/2026 20:51:56,2,Sarah,Johnson,true,network
+log: 04/17/2026 20:51:56 : 100,Alan,Walker,5001,01/01/2026,04/17/2026 20:51:56,1,John,Smith,true
+log: 04/17/2026 20:51:56 : 101,Beth,White,5002,01/02/2026,04/17/2026 20:51:56,3,Mike,Brown,false
+log: 04/17/2026 20:51:56 : 102,Chris,Green,5003,01/03/2026,04/17/2026 20:51:56,1,John,Smith,true
+log: 04/17/2026 20:51:56 : Work Order File Created. Program Exiting

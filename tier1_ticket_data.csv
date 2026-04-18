@@ -1,0 +1,4 @@
+customerId,firstName,lastName,email,address,phoneNumber,accountNumber,ticketId,createdAt
+100,Alan,Walker,alan@email.com,111FirstSt,5550001111,ACC100,5001,01/01/2026
+101,Beth,White,beth@email.com,222SecondSt,5550002222,ACC101,5002,01/02/2026
+102,Chris,Green,chris@email.com,333ThirdSt,5550003333,ACC102,5003,01/03/2026
